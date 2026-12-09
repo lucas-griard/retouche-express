@@ -1,5 +1,7 @@
 # Retouche Express
 
+▶️ [Voir la démo (https://youtu.be/f81JmkYT1pY)
+
 Un petit outil pour Mac que j'ai développé pour moi : **Contrôle + Option + R** ouvre une fenêtre, tu colles un texte, et tu le corriges, le traduis, le raccourcis ou le rends plus poli grâce à l'IA (API Gemini de Google).
 
 ![Aperçu de Retouche Express (exemple simulé)](apercu.png)
